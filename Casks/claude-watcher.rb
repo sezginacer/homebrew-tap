@@ -1,6 +1,6 @@
 cask "claude-watcher" do
-  version "1.4.2"
-  sha256 "139b8af5c1503d2926229426a8d6d0db684613a9ce4f3e1ad95ca47d2a200be9"
+  version "1.4.3"
+  sha256 "fd0d30f64dd1f884a5804be022e376c7097f4d1be613006ec4bdfd7323f357f5"
 
   url "https://github.com/sezginacer/claude-watcher/releases/download/v#{version}/ClaudeWatcher-#{version}.zip"
   name "Claude Watcher"
