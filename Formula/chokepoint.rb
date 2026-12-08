@@ -1,7 +1,6 @@
 class Chokepoint < Formula
   desc "Simulated external service for load testing a dependency bottleneck"
   homepage "https://github.com/sezginacer/chokepoint"
-  version "0.4.0"
   license "MIT"
 
   on_macos do
