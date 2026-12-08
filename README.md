@@ -12,7 +12,9 @@ Homebrew tap for:
 
   ```bash
   brew install sezginacer/tap/chokepoint
-  chokepoint "$(brew --prefix)/share/chokepoint/config.yaml"
+  chokepoint config.yaml
   ```
+
+  An example config is in `$(brew --prefix)/share/chokepoint`.
 
 Upgrade with `brew upgrade <name>`, remove with `brew uninstall <name>`.
