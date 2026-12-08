@@ -15,6 +15,10 @@ Homebrew tap for:
   chokepoint config.yaml
   ```
 
-  An example config is in `$(brew --prefix)/share/chokepoint`.
+  To try it with the example config:
+
+  ```bash
+  chokepoint "$(brew --prefix)/share/chokepoint/config.yaml"
+  ```
 
 Upgrade with `brew upgrade <name>`, remove with `brew uninstall <name>`.
