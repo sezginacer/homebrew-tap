@@ -5,23 +5,23 @@ class Chokepoint < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.4/chokepoint-v0.4.4-aarch64-apple-darwin.tar.gz"
-      sha256 "af5d853c8335e3ed995b4c99ea778c3f8788d614af1945a89f1a5968e7c85b49"
+      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.5/chokepoint-v0.4.5-aarch64-apple-darwin.tar.gz"
+      sha256 "5490089e0817d1e6eb09b89624cef1c9605acfabb80dcc46588b50f87cae2471"
     end
     on_intel do
-      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.4/chokepoint-v0.4.4-x86_64-apple-darwin.tar.gz"
-      sha256 "08277f2fd40d69b897033e1826026e4c6345c2a32a7d62f531a75f628d456733"
+      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.5/chokepoint-v0.4.5-x86_64-apple-darwin.tar.gz"
+      sha256 "ab10d343dfb4eaed59999aa7ed51c07ff8052b5274c42b4e12d63b7f32c5ec24"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.4/chokepoint-v0.4.4-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "608b1329fa9e886e662c5da4a68f4d4b5196a9a317d48b3b876938963ac29314"
+      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.5/chokepoint-v0.4.5-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d57766e0d403a10eaa922bdf4cb6bf4943c428c90330836c9b08702715b036c8"
     end
     on_intel do
-      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.4/chokepoint-v0.4.4-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "33e2fd9552fbf39682593e391d3ad00a7fe53bdbc53b893d6cc81f6a5a9fecfb"
+      url "https://github.com/sezginacer/chokepoint/releases/download/v0.4.5/chokepoint-v0.4.5-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d6a530d1619caff61a178ecb5d231e7baa8f89b0b137d3934a6d5aa22b8ce698"
     end
   end
 
